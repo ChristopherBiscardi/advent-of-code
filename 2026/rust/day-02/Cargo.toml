@@ -21,3 +21,6 @@ test-log.workspace = true
 name = "day-02-bench"
 path = "benches/benchmarks.rs"
 harness = false
+
+[lints]
+workspace = true

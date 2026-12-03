@@ -21,3 +21,6 @@ test-log.workspace = true
 name = "{{project-name}}-bench"
 path = "benches/benchmarks.rs"
 harness = false
+
+[lints]
+workspace = true

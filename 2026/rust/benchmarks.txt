@@ -1,5 +1,6 @@
 day_01_bench  fastest       │ slowest       │ median        │ mean          │ samples │ iters
 ├─ part1      36.33 µs      │ 63.99 µs      │ 38.99 µs      │ 39.69 µs      │ 100     │ 100
+├─ part1_cleanup  35.45 µs      │ 49.12 µs      │ 36.91 µs      │ 37.62 µs      │ 100     │ 100
 ╰─ part2      35.41 µs      │ 50.95 µs      │ 37.62 µs      │ 38.3 µs       │ 100     │ 100
 
 day_02_bench  fastest       │ slowest       │ median        │ mean          │ samples │ iters
