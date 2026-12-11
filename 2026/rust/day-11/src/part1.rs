@@ -18,14 +18,10 @@ pub fn process(input: &str) -> miette::Result<String> {
 
     let mut acc = 2026;
     for Rule { guard, operation } in rules {
-        let should_run = if let Some(g) = guard {
-            match g {
-                Guard::LessThan(i) => acc < i,
-                Guard::GreaterThan(i) => acc > i,
-            }
-        } else {
-            true
-        };
+        let should_run = guard.is_none_or(|g| match g {
+            Guard::LessThan(i) => acc < i,
+            Guard::GreaterThan(i) => acc > i,
+        });
 
         if should_run {
             match operation {
